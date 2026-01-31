@@ -1,0 +1,64 @@
+# apt 软件包清单
+# 描述: 包含系统级核心依赖，通过 `sudo apt install` 安装。
+# 用法: cat packages.txt | xargs sudo apt install -y
+
+
+# 核心编译与构建工具
+# ------------------------------------------------
+
+# 几乎所有源码编译都依赖它们
+build-essential
+
+# Git 版本控制系统
+git
+
+# 下载工具，脚本必备
+curl
+wget
+
+# 基础解压工具
+unzip
+zip
+
+# 添加 PPA 和管理仓库所需
+software-properties-common
+apt-transport-https
+
+
+# Shell 与终端基础
+# ------------------------------------------------
+
+# Tmux 终端复用器
+tmux
+
+# GNU Stow，用于优雅地管理 dotfiles 软链接
+stow
+
+# Bash 自动补全增强
+bash-completion
+
+# 字体管理，提供 fc-cache 命令刷新字体缓存
+fontconfig
+
+
+# 系统与网络工具
+# ------------------------------------------------
+
+# 提供 netstat 等命令，用于查看端口
+net-tools
+
+# 文件类型识别工具
+file
+
+# 访问剪贴板工具
+xclip
+
+
+# Docker 环境
+# ------------------------------------------------
+# 注意：在 Ubuntu 上完整安装 Docker 需要添加官方 GPG 密钥和仓库。
+# 这些包是 Docker 引擎和 Compose 插件的核心，但可能需要额外脚本来完成完整设置。
+ca-certificates
+gnupg
+docker.io
+docker-compose-plugin

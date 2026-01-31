@@ -1,0 +1,77 @@
+# Homebrew 软件包清单
+# 描述: 包含所有效率和开发工具，通过 `brew bundle --file=Brewfile` 安装。
+# 定位: 这些工具更新快，且与系统底层耦合度低。
+
+# Shell 与提示符增强
+# ------------------------------------------------
+
+# Starship: 高度可定制的跨平台提示符
+brew "starship"
+
+
+# 导航与模糊搜索
+# ------------------------------------------------
+
+# Zoxide: 智能 cd 命令，根据你的使用频率跳转目录
+brew "zoxide"
+
+# fzf: 命令行模糊搜索神器，可以与任何列表数据集成
+brew "fzf"
+
+
+# 现代化命令行替代品
+# ------------------------------------------------
+
+# eza: ls 的现代化替代品，支持图标、Git 状态、树状视图
+brew "eza"
+
+# bat: cat 的现代化替代品，支持语法高亮和 Git 集成
+brew "bat"
+
+# ripgrep (rg): grep 的超高速替代品，默认忽略 .gitignore 内容
+brew "ripgrep"
+
+# fd-find (fd): find 的超高速替代品，语法更友好
+brew "fd"
+
+# tldr: man pages 的简化版，提供常见用例，告别繁琐文档
+brew "tldr"
+
+
+# Git 生态与差异对比
+# ------------------------------------------------
+
+# git-delta: 功能极其强大的 diff 查看工具，让 git diff 结果像 IDE 一样清晰
+brew "git-delta"
+
+# lazygit: 为懒人准备的 Git 终端 UI，所有 Git 操作都只需按几个键
+brew "lazygit"
+
+
+# 开发环境与语言管理
+# ------------------------------------------------
+
+# nvm: Node.js 版本管理器
+brew "nvm"
+
+# pyenv: Python 版本管理器
+brew "pyenv"
+
+# jq: 命令行 JSON 处理工具，处理 API 返回结果的神器
+brew "jq"
+
+# yq: 命令行 YAML, XML, TOML 处理工具，修改配置文件必备
+brew "yq"
+
+
+# 系统监控与杂项
+# ------------------------------------------------
+
+# btop: htop 的更现代化版本，UI 更炫酷，信息更全面
+brew "btop"
+
+# lazydocker: Docker 的终端 UI，轻松管理容器、镜像和服务
+brew "lazydocker"
+
+# trash-cli: 安全的 rm 命令，将文件移动到回收站而不是直接删除
+brew "trash-cli"

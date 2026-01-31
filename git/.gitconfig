@@ -1,0 +1,84 @@
+[user]
+    # 这里留空。
+    # 创建一个 .gitconfig.local 文件存 name/email，
+    # 并在 setup.sh 中检测并创建它，防止个人邮箱泄露到 dotfiles 仓库。
+    # 或者使用下方的 include 方式。
+
+[include]
+    # 引用本地的私有配置 (name, email, token)
+    path = ~/.gitconfig.local
+
+[core]
+    editor = vim
+    excludesfile = ~/.gitignore_global
+    # 配置文件路径区分大小写 (Mac/Windows 不敏感，Linux 敏感，true 更安全)
+    ignorecase = false
+    # 处理行尾换行符：提交时转 LF，检出时根据系统决定
+    autocrlf = input
+    # 启用在此配置中显示中文文件名，否则是乱码
+    quotepath = false
+
+[color]
+    # 开启颜色显示
+    ui = always
+[color "branch"]
+    current = yellow reverse
+    local = yellow
+    remote = green
+[color "diff"]
+    meta = yellow bold
+    frag = magenta bold
+    old = red bold
+    new = green bold
+
+[alias]
+    # --- 常用缩写 ---
+    s = status -sb
+    st = status
+    co = checkout
+    ci = commit
+    br = branch
+    cp = cherry-pick
+
+    # --- 增强命令 ---
+    # lg: 极其漂亮的单行日志，显示哈希、时间、作者、分支图
+    lg = log --graph --pretty=format:'%Cred%h%Creset -%C(yellow)%d%Creset %s %Cgreen(%cr) %C(bold blue)<%an>%Creset' --abbrev-commit --date=relative
+
+    # 撤销 / 重置
+    unstage = reset HEAD    # 把文件从暂存区踢出来
+    last = log -1 HEAD      # 查看最近一次提交
+    amend = commit --amend  # 修改最近一次提交，但是不改 message
+
+    # 差异
+    df = diff
+    dt = difftool
+
+[push]
+    # 自动设置上游分支。
+    # 以后新建分支 push 时，不用再输 git push --set-upstream origin feature-xxx
+    # 直接 git push 即可。
+    autoSetupRemote = true
+    default = simple
+
+[pull]
+    # pull 的时候默认使用 rebase 而不是 merge
+    # 这样你的提交记录是一条直线，不会有一堆 "Merge branch..." 的垃圾提交
+    rebase = true
+
+[diff]
+    # 使用更好的差异算法，能更智能地识别代码移动
+    algorithm = histogram
+
+[tool]
+    prompt = false
+
+[merge]
+    tool = vimdiff
+    conflictstyle = diff3
+
+[init]
+    defaultBranch = main
+
+[help]
+    # 输错命令时自动纠正，例如 git statsu -> git status
+    autocorrect = 1
