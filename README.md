@@ -201,7 +201,7 @@ gnupg
 ### 安装
 ```bash
 # 1. 克隆仓库
-git clone https://github.com/polyhedronx/dotfiles.git ~/dotfiles
+git clone https://github.com/Polyhedronx/Dotfiles.git ~/dotfiles
 cd ~/dotfiles
 
 # 2. 运行安装脚本
