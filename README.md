@@ -67,6 +67,7 @@ dotfiles/
 ├── setup.sh                    # 一键安装脚本，自动安装依赖和配置
 ├── uninstall.sh                # 安全卸载脚本，恢复原始状态
 ├── README.md                   # 本文档
+├── .gitignore                  # 上传 Git 仓库所需要忽略的内容
 └── LICENSE                     # 许可证文件
 ```
 
