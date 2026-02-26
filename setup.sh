@@ -122,7 +122,7 @@ install_dependencies() {
         # 安装 packages.txt 中的包
         if [ -f "$DOTFILES_DIR/install/packages.txt" ]; then
             info "正在安装 packages.txt 中的包..."
-            xargs sudo apt install -y < "$DOTFILES_DIR/install/packages.txt"
+            grep -v '#' packages.txt | xargs sudo apt install -y < "$DOTFILES_DIR/install/packages.txt"
             success "packages.txt 包安装完成"
         else
             warning "packages.txt 未找到"
